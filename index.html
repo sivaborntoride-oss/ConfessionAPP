@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anonymous Confessions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Submit Your Confession</h1>
+        <form id="confessionForm" enctype="multipart/form-data">
+            <label for="category">Category:</label>
+            <select id="category" name="category" required>
+                <option value="">Select a category</option>
+                <option value="relationship">Relationship</option>
+                <option value="office">Office</option>
+                <option value="fear">Fear</option>
+                <option value="funny">Funny</option>
+            </select>
+            <label for="story">Your Story:</label>
+            <textarea id="story" name="story" rows="6" required></textarea>
+            <label for="file">Optional File Upload:</label>
+            <input type="file" id="file" name="file">
+            <button type="submit">Submit</button>
+        </form>
+        <div id="successMsg" class="hidden">Thank you for your confession!</div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>

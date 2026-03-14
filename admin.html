@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin - Confessions</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .confession {
+            border-bottom: 1px solid #eee;
+            padding: 12px 0;
+        }
+        .confession:last-child {
+            border-bottom: none;
+        }
+        .category {
+            font-weight: bold;
+            color: #0078d7;
+        }
+        .date {
+            color: #888;
+            font-size: 12px;
+        }
+        .file-link {
+            color: #005fa3;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Submitted Confessions (Admin)</h1>
+        <div id="confessionsList"></div>
+        <button onclick="window.location.href='index.html'">Back to Submit</button>
+    </div>
+    <script src="admin.js"></script>
+</body>
+</html>
